@@ -1,0 +1,24 @@
+{
+  "name": "com.novaframework.unity.gooasset",
+  "displayName": "NovaFramework.GooAsset",
+  "description": "The gooasset module for NovaFramework",
+  "version": "1.0.0",
+  "unity": "2018.3",
+  "unityRelease": "0f1",
+  "license": "MIT",
+  "keywords": [ "Unity", "NovaFramework", "GooAsset" ],
+  "author": {
+    "name": "hurley",
+    "email": "yoseasoft@163.com",
+    "url": "https://github.com/yoseasoft/com.novaframework.unity.gooasset"
+  },
+  "repository": {
+    "name": "com.novaframework.unity.gooasset",
+    "type": "git",
+    "url": "https://github.com/yoseasoft/com.novaframework.unity.gooasset.git"
+  },
+  "relatedPackages": {},
+  "dependencies": {
+    "com.yoseasoft.gooasset": "1.0.0"
+  }
+}

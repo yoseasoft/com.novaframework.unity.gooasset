@@ -1,0 +1,21 @@
+{
+    "name": "NovaEditor.GooAsset",
+    "rootNamespace": "",
+    "references": [
+        "GUID:c388e84f11e3a5f4cb2674ba273150a0",
+        "GUID:420ca5e72cafc6a4c9ed4cbd204f46f7",
+        "GUID:37684c07381711a438844033ad7e6728",
+        "GUID:841ce276f78a89e4c930e64580caf1c7"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
