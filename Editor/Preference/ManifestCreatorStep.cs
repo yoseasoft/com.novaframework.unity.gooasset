@@ -70,14 +70,14 @@ namespace NovaFramework.Editor.Preference
                 var contextFilePathObject = localPaths.Find(path => path.name == "CONTEXT_FILE_PATH");
                 var configFilePathObject = localPaths.Find(path => path.name == "CONFIG_FILE_PATH");
 
-                string aotLibraryPath = aotLibraryPathObject?.defaultValue ?? PresetConfiguration.DefaultOriginalResourceRelativePath + @"/Aot";
-                string codeLibraryPath = linkLibraryPathObject?.defaultValue ?? PresetConfiguration.DefaultOriginalResourceRelativePath + @"/Code";
-                string contextFilePath = contextFilePathObject?.defaultValue ?? PresetConfiguration.DefaultOriginalResourceRelativePath + @"/Context";
-                string configFilePath = configFilePathObject?.defaultValue ?? PresetConfiguration.DefaultOriginalResourceRelativePath + @"/Config";
-                string scenePath = PresetConfiguration.DefaultOriginalResourceRelativePath + @"/Scene";
-                string modelPath = PresetConfiguration.DefaultOriginalResourceRelativePath + @"/Model";
-                string guiPath = PresetConfiguration.DefaultOriginalResourceRelativePath + @"/Gui";
-                string texturePath = PresetConfiguration.DefaultOriginalResourceRelativePath + @"/Texture";
+                string aotLibraryPath = aotLibraryPathObject?.defaultValue ?? PresetConfiguration.DefaultRawResourceRelativePath + @"/Aot";
+                string codeLibraryPath = linkLibraryPathObject?.defaultValue ?? PresetConfiguration.DefaultRawResourceRelativePath + @"/Code";
+                string contextFilePath = contextFilePathObject?.defaultValue ?? PresetConfiguration.DefaultRawResourceRelativePath + @"/Context";
+                string configFilePath = configFilePathObject?.defaultValue ?? PresetConfiguration.DefaultRawResourceRelativePath + @"/Config";
+                string scenePath = PresetConfiguration.DefaultRawResourceRelativePath + @"/Scene";
+                string modelPath = PresetConfiguration.DefaultRawResourceRelativePath + @"/Model";
+                string guiPath = PresetConfiguration.DefaultRawResourceRelativePath + @"/Gui";
+                string texturePath = PresetConfiguration.DefaultRawResourceRelativePath + @"/Texture";
                 
                 // 创建默认资源组
                 UnityEngine.Object aotLibraryTarget = GetOrCreateAssetAtPath(aotLibraryPath);
